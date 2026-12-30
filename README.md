@@ -1,31 +1,31 @@
 # Hi, I'm Prakhar Agrawal 👋
 
-I'm a Computer Science student from Greater Noida, India. I build Android apps, websites and small games, mostly with Java, Python and web technologies.
+I'm a Data Engineer. I build and fix data pipelines with PySpark, SQL and Azure Databricks, and automate the manual work around them.
 
-## Projects
-
-### [Savvy](https://github.com/basicprakhar/Savvy) · [Live site](https://basicprakhar.github.io/Savvy/)
-A learning website, built as a team of three, that arranges programming topics into step-by-step roadmaps from beginner to advanced. It covers web and Android development, C, C++, Java, data structures and algorithms, operating systems and computer networks.
-
-**Built with:** HTML, CSS, JavaScript, Bootstrap
-
-### [Python Games](https://github.com/basicprakhar/Python_Projects)
-A collection of small 2D and 3D games I made in school, including Snake, a car game and a Minecraft-style block world.
-
-**Built with:** Python, Ursina
-
-### [Weather Forecaster](https://github.com/basicprakhar/Weather_Forecaster)
-A command-line tool that shows the current weather for any city, using the OpenWeather API.
-
-**Built with:** Python
+Before moving into data engineering, I spent 11 months as a freelance Android developer, building Kotlin apps for clients. I have a BTech in Computer Science with Artificial Intelligence (2025).
 
 ## Skills
 
-- **Languages:** Java, Python, Kotlin, C, JavaScript
-- **Mobile:** Android, Gradle, Firebase
-- **Web and data:** HTML, CSS, Bootstrap, Django, MySQL
+- **Data engineering:** PySpark, SQL, Azure Databricks, Delta tables, Azure Data Factory
+- **Languages:** Python, SQL, Kotlin, Java
+- **Android:** Kotlin, Firebase
 - **Tools:** Git, GitHub, Linux
-- **Design and video:** Photoshop, Premiere Pro, After Effects, Canva
+
+## Certifications
+
+- Databricks Certified Data Engineer Associate
+- Claude Certified Developer - Professional
+- Claude Certified Developer - Foundations
+- Claude Certified Architect - Foundations
+- Claude Certified Associate - Foundations
+
+## Earlier projects
+
+My work projects are private. These are from my school and college years:
+
+- **[Savvy](https://github.com/basicprakhar/Savvy)** ([live site](https://basicprakhar.github.io/Savvy/)): a learning website with step-by-step programming roadmaps, built by a team of three with HTML, CSS, JavaScript and Bootstrap.
+- **[Weather Forecaster](https://github.com/basicprakhar/Weather_Forecaster)**: a Python command-line tool that shows the current weather for any city, using the OpenWeather API.
+- **[Python Games](https://github.com/basicprakhar/Python_Projects)**: small 2D and 3D games made with Python and Ursina.
 
 ## Contact
 
