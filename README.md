@@ -30,6 +30,12 @@ Before moving into data engineering, I spent 11 months as a freelance Android de
 | **Anthropic** | Claude Certified Architect - Foundations |
 | **Anthropic** | Claude Certified Associate - Foundations |
 
+## Featured project
+
+**[India Metro Weather Pipeline](https://github.com/basicprakhar/india-metro-weather-pipeline)** · [Live dashboard](https://india-metro-weather.streamlit.app/)
+
+An automated pipeline for daily weather in 14 Indian cities since 1991, about 184,000 rows. Python loads the data, dbt and DuckDB model and test it in SQL, and GitHub Actions is set up to refresh it daily.
+
 ## Earlier projects
 
 My work projects are private. These are from my school and college years.
