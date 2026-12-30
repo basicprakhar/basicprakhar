@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 290" role="img" aria-labelledby="t"><title id="t">Prakhar Agrawal, Data Engineer</title>
+<style>text{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Helvetica,Arial,sans-serif}.d{animation:m 6s linear infinite}@keyframes m{from{transform:translateX(0)}to{transform:translateX(720px)}}@media (prefers-reduced-motion:reduce){.d{animation:none;opacity:0}}</style>
+<rect x="1" y="1" width="898" height="288" rx="14" fill="#f3f6f8" stroke="#d8e0e6" stroke-width="2"/>
+<text x="60" y="88" font-size="56" font-weight="700" letter-spacing="-1" fill="#14202b">Prakhar Agrawal</text>
+<text x="62" y="138" font-size="33" fill="#4a5b6a">Data Engineer · PySpark, SQL, Azure Databricks</text>
+<line x1="90" y1="218" x2="810" y2="218" stroke="#b9c6d1" stroke-width="4"/>
+<circle class="d" cx="90" cy="218" r="5" fill="#14202b" style="animation-delay:-0s"/>
+<circle class="d" cx="90" cy="218" r="5" fill="#14202b" style="animation-delay:-1.5s"/>
+<circle class="d" cx="90" cy="218" r="5" fill="#14202b" style="animation-delay:-3s"/>
+<circle class="d" cx="90" cy="218" r="5" fill="#14202b" style="animation-delay:-4.5s"/>
+<circle cx="90" cy="218" r="17" fill="#7d8f9e" stroke="#f3f6f8" stroke-width="6"/><text x="90" y="266" font-size="25" text-anchor="middle" fill="#33434f">Raw</text>
+<circle cx="270" cy="218" r="17" fill="#c07a45" stroke="#f3f6f8" stroke-width="6"/><text x="270" y="266" font-size="25" text-anchor="middle" fill="#33434f">Bronze</text>
+<circle cx="450" cy="218" r="17" fill="#9fb0bd" stroke="#f3f6f8" stroke-width="6"/><text x="450" y="266" font-size="25" text-anchor="middle" fill="#33434f">Silver</text>
+<circle cx="630" cy="218" r="17" fill="#dba62c" stroke="#f3f6f8" stroke-width="6"/><text x="630" y="266" font-size="25" text-anchor="middle" fill="#33434f">Gold</text>
+<circle cx="810" cy="218" r="17" fill="#2f9e8f" stroke="#f3f6f8" stroke-width="6"/><text x="810" y="266" font-size="25" text-anchor="middle" fill="#33434f">Reports</text>
+</svg>
