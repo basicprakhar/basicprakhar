@@ -30,11 +30,23 @@ Before moving into data engineering, I spent 11 months as a freelance Android de
 | **Anthropic** | Claude Certified Architect - Foundations |
 | **Anthropic** | Claude Certified Associate - Foundations |
 
-## Featured project
+## Featured projects
+
+**[RupeeProof](https://github.com/basicprakhar/RupeeProof)**
+
+A UPI payments lakehouse on Databricks, built with PySpark and SQL on synthetic data. It sends itself duplicate, late and broken events, crashes runs halfway, and then proves that every rupee is still accounted for. Tested with up to 1.09 million events.
+
+**[FundGraveyard](https://github.com/basicprakhar/FundGraveyard)** · [Live page](https://basicprakhar.github.io/FundGraveyard/)
+
+Shows how US fund returns change when the funds that vanished are counted too. One Databricks job loads 16.3 million reported numbers from SEC filings with PySpark, and a separate SQL check recalculates the result.
 
 **[India Metro Weather Pipeline](https://github.com/basicprakhar/india-metro-weather-pipeline)** · [Live dashboard](https://india-metro-weather.streamlit.app/)
 
-An automated pipeline for daily weather in 14 Indian cities since 1991, about 184,000 rows. Python loads the data, dbt and DuckDB model and test it in SQL, and GitHub Actions is set up to refresh it daily.
+Daily weather for 14 Indian cities since 1991, about 184,000 rows. Python loads the data, dbt and DuckDB model and test it in SQL, and GitHub Actions refreshes it every day.
+
+**[Nox](https://github.com/basicprakhar/Nox)**
+
+A personal AI assistant in Telegram, written in TypeScript on Cloudflare Workers. It handles reminders, morning briefings, web search and voice notes.
 
 ## Earlier projects
 
@@ -43,5 +55,4 @@ My work projects are private. These are from my school and college years.
 | Project | What it is | Built with |
 |:--|:--|:--|
 | **[Savvy](https://github.com/basicprakhar/Savvy)**<br>[Live site](https://basicprakhar.github.io/Savvy/) | Learning website with step-by-step programming roadmaps, built by a team of three | HTML, CSS, JavaScript, Bootstrap |
-| **[Weather Forecaster](https://github.com/basicprakhar/Weather_Forecaster)** | Command-line tool that shows the current weather for any city | Python, OpenWeather API |
 | **[Python Games](https://github.com/basicprakhar/Python_Projects)** | Small 2D and 3D games | Python, Ursina |
