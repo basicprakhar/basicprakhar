@@ -1,9 +1,9 @@
-<a href="https://basicprakhar.github.io/"><img src="assets/stack.svg" width="100%" alt="Prakhar Agrawal, Data Engineer. PySpark, SQL, Azure Databricks. Raw data falls through bronze, silver and gold layers."></a>
+<a href="https://basicprakhar.pages.dev/"><img src="assets/stack.svg" width="100%" alt="Prakhar Agrawal, Data Engineer. PySpark, SQL, Azure Databricks. Raw data falls through bronze, silver and gold layers."></a>
 
 I build and fix data pipelines, and automate the manual work around them. Before this, I spent 11 months as a freelance Android developer, building Kotlin apps for clients. BTech in Computer Science with Artificial Intelligence (2025).
 
 <p>
-<a href="https://basicprakhar.github.io/"><img src="assets/link-portfolio.svg" width="415" alt="Portfolio website"></a>
+<a href="https://basicprakhar.pages.dev/"><img src="assets/link-portfolio.svg" width="415" alt="Portfolio website"></a>
 <a href="https://linkedin.com/in/basicprakhar"><img src="assets/link-linkedin.svg" width="415" alt="LinkedIn"></a>
 <a href="https://india-metro-weather.streamlit.app/"><img src="assets/link-dashboard.svg" width="415" alt="Live weather dashboard"></a>
 <a href="https://basicprakhar.github.io/FundGraveyard/"><img src="assets/link-graveyard.svg" width="415" alt="FundGraveyard live page"></a>
